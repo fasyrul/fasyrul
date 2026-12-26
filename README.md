@@ -12,14 +12,14 @@
 
 </div>
 
-I'm a **Bachelor of Engineering (Hons.) in Intelligent Systems Engineering** student at **UiTM Shah Alam** (CGPA **3.68**, MUET **3.5**), holding a **Diploma in Computer Science** from **UiTM Machang** (CGPA **3.50**). I build practical AI and data-driven applications — from **local LLMs, restricted RAG, and voice dialogue pipelines** to **fuzzy-logic engines, rule-based expert systems, ML analytics, and IoT dashboards**.
+I'm a **Bachelor of Engineering (Hons.) in Intelligent Systems Engineering** student at **UiTM Shah Alam** (CGPA **3.68**, MUET **3.5**), holding a **Diploma in Computer Science** from **UiTM Machang** (CGPA **3.50**). I build practical AI and data-driven applications — from **local/cloud LLMs, RAG, and voice dialogue pipelines** to **fuzzy-logic engines, rule-based expert systems, ML analytics, and IoT dashboards**.
 
 📍 Shah Alam, Selangor, Malaysia &nbsp;|&nbsp; 🔎 Seeking an **AI / Data / Software Engineering Internship** (Available March 2027 · 3+ months)
 
 ---
 
 ## 🚀 About Me
-- 🧠 **AI & Voice LLM Systems:** Building speech-to-speech pipelines with local LLMs (**Qwen3-1.7B** via LM Studio), restricted **RAG** (**ChromaDB** + `multilingual-e5-small` ONNX), **faster-whisper**, and **Edge TTS**.
+- 🧠 **AI & Voice LLM Systems:** Building voice-based AI prototypes with local and cloud LLMs (**Gemini**, **OpenAI**, **Groq**, local **Qwen3-1.7B**), **RAG** (**ChromaDB**, Gemini & `multilingual-e5-small` ONNX embeddings), **faster-whisper**, **ElevenLabs Scribe**, and **Edge/OpenAI/Gemini TTS**.
 - 📊 **Data Science & ML:** Text mining (**TF-IDF**, Information Gain), supervised ML (**Naive Bayes**, **SVM**, **Random Forest**), **Genetic Algorithms**, **Weka**, **RapidMiner**, and **Power BI**.
 - 🧩 **Intelligent Web Apps:** Designing interactive **Mamdani fuzzy-logic** analyzers, **rule-based expert systems**, and civic prototypes with **React**, **TypeScript**, **Tailwind CSS**, and **Leaflet**.
 - 🔌 **Hardware & IoT:** Connecting dual-**Arduino** sensor and servo-gate setups to real-time **Streamlit** and **Firebase** dashboards.
@@ -29,7 +29,7 @@ I'm a **Bachelor of Engineering (Hons.) in Intelligent Systems Engineering** stu
 
 ## 🎓 Education
 - **B.Eng. (Hons.) in Intelligent Systems Engineering**, Universiti Teknologi MARA (UiTM) Shah Alam · *Mar 2025 – Present* · CGPA **3.68** | MUET **3.5**
-  - *Final-Year Project:* **[SuaraKlinik](https://github.com/fasyrul/suaraklinik-ai-receptionist)**, a Bahasa Melayu voice-based AI clinic receptionist using `faster-whisper`, Qwen3-1.7B, restricted RAG (`ChromaDB` + `multilingual-e5-small` ONNX), and Edge TTS
+  - *Final-Year Project:* **[SuaraKlinik](https://github.com/fasyrul/suaraklinik-ai-receptionist)**, a Bahasa Melayu and code-mixed voice-based AI clinic receptionist with local/cloud LLMs, RAG, safety boundaries, and SQLite booking
 - **Diploma in Computer Science**, Universiti Teknologi MARA (UiTM) Machang · *Oct 2022 – Feb 2025* · CGPA **3.50**
 
 ---
@@ -37,10 +37,11 @@ I'm a **Bachelor of Engineering (Hons.) in Intelligent Systems Engineering** stu
 ## 🛠️ Featured Projects
 
 ### 🎙️ [SuaraKlinik — Voice-Based AI Clinic Receptionist](https://github.com/fasyrul/suaraklinik-ai-receptionist)
-*Final Year Project (In Progress) · Jun 2026 – Present*
-- Bahasa Melayu voice-based AI clinic receptionist supporting hands-free & reviewed browser calls, FAQ answering, patient profile lookups, and slot-filling appointment booking/rescheduling/cancellation with explicit confirmation guardrails.
-- Powered by local **faster-whisper** STT, **Qwen3-1.7B** (LM Studio), restricted **ChromaDB** + **ONNX `multilingual-e5-small`** RAG over 50 clinic FAQs, **Edge TTS**, and **SQLite**.
-- `Python` `Qwen3-1.7B` `RAG` `ChromaDB` `faster-whisper` `ONNX Runtime` `Edge TTS` `SQLite`
+*Final Year Project · Jun 2026 – Present*
+- Built a Bahasa Melayu and code-mixed voice receptionist web prototype (VisKlinik scenario) supporting hands-free and reviewed browser calls, RAG clinic FAQs, medical/emergency safety refusals, and SQLite appointment booking with confirmation checks.
+- Supports local and cloud AI (**Gemini**, **OpenAI**, **Groq**, local **Qwen3-1.7B**, **faster-whisper**, **ElevenLabs Scribe**, **Edge/OpenAI/Gemini TTS**, **ChromaDB** + **ONNX `multilingual-e5-small`**) with a local silence filter for voice input.
+- Evaluated on synthetic bilingual test sets and 119 unit tests: **91.7%** 12-class intent accuracy, **100%** safety compliance (60/60), and **0.56 → 0.99** RAG factual accuracy.
+- `Python` `JavaScript` `SQLite` `RAG` `ChromaDB` `faster-whisper` `Cloud AI APIs` `Edge TTS` `ONNX Runtime`
 
 ### 🚶 [WalkLens — Township Walkability Web Prototype](https://github.com/fasyrul/walklens-township-walkability) · [Live Demo ↗](https://walklens.pages.dev)
 *Sime Darby Property University Hackathon (Team Promptmaxxing) · Oct 2026*
@@ -117,12 +118,14 @@ I'm a **Bachelor of Engineering (Hons.) in Intelligent Systems Engineering** stu
 ![C++](https://img.shields.io/badge/C%2B%2B%20(Arduino)-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 **AI, LLMs & Speech**  
-![LLMs](https://img.shields.io/badge/LLMs-Qwen3--1.7B-00D4FF?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-ChromaDB%20%2B%20E5--Small-0EA5E9?style=for-the-badge)
-![Faster-Whisper](https://img.shields.io/badge/STT-faster--whisper-1E293B?style=for-the-badge)
-![Edge TTS](https://img.shields.io/badge/TTS-Edge%20TTS-0284C7?style=for-the-badge)
-![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![Qwen3](https://img.shields.io/badge/Local%20LLM-Qwen3--1.7B-00D4FF?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-ChromaDB%20%2B%20Embeddings-0EA5E9?style=for-the-badge)
+![STT](https://img.shields.io/badge/STT-faster--whisper%20%2B%20Scribe-1E293B?style=for-the-badge)
+![TTS](https://img.shields.io/badge/TTS-Edge%20%2F%20OpenAI%20%2F%20Gemini-0284C7?style=for-the-badge)
+![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
 ![Fuzzy Logic](https://img.shields.io/badge/Fuzzy%20Logic-Mamdani-06B6D4?style=for-the-badge)
 ![Genetic Algorithms](https://img.shields.io/badge/Genetic%20Algorithms-Optimization-0891B2?style=for-the-badge)
 
